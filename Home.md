@@ -12,3 +12,10 @@ Technologies used:
 * YARP [YARP Reverse proxy](https://microsoft.github.io/reverse-proxy/)
 * Entity Framework [Entity Framework ](https://learn.microsoft.com/en-us/ef/)
 * 
+
+Tools used:
+* JetBrains Rider
+* DataGrip
+* Visual Studio cde
+* Postman
+* Docker Desktop
